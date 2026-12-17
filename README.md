@@ -24,3 +24,65 @@ Calculates how a PHP 250 bill is divided among four friends using integer divisi
 ## My Prediction
 
 I predicted that dividing 250 by 4 using integer division would result in 62 because the decimal part is removed. The remainder is 2. When using double, the exact share is PHP 62.50.
+
+## Screenshots / Evidence
+
+> **How to add your screenshots:** Replace each INSERT SCREENSHOT HERE line with your screenshot. Save the image in this repository (for example, in a folder named `screenshots`) and use its relative path in Markdown, such as `![.NET version](screenshots/dotnet-version.png)`.
+
+### Part A – Environment Setup
+
+**1. .NET SDK version (`dotnet --version`)**
+
+[INSERT SCREENSHOT HERE – dotnet --version]
+
+**2. Visual Studio Code open with the Console App project**
+
+[INSERT SCREENSHOT HERE – project open in VS Code]
+
+**3. First program running successfully**
+
+[INSERT SCREENSHOT HERE – Hello NTC output]
+
+**4. Git version (`git --version`)**
+
+[INSERT SCREENSHOT HERE – git version]
+
+**5. Git username and email configuration**
+
+[INSERT SCREENSHOT HERE – git config user.name and git config user.email]
+
+**6. GitHub repository**
+
+[INSERT SCREENSHOT HERE – repository page showing the project files]
+
+### Part B – Program Outputs
+
+**7. Program 1 – Hello NTC**
+
+[INSERT SCREENSHOT HERE – Program 1 output]
+
+**8. Program 2 – Student Profile**
+
+[INSERT SCREENSHOT HERE – Program 2 output]
+
+**9. Program 3 – Bill Splitter**
+
+[INSERT SCREENSHOT HERE – Program 3 output]
+
+### Part C – Compile Error Practice
+
+**10. CS1002 – Semicolon Expected**
+
+[INSERT SCREENSHOT HERE – error shown after removing a semicolon]
+
+**11. CS0103 – Name Does Not Exist**
+
+[INSERT SCREENSHOT HERE – error shown after changing Console to console]
+
+**12. Git practice – `git pull`**
+
+[INSERT SCREENSHOT HERE – successful git pull command]
+
+---
+
+**Reminder:** Update the sample age, GWA, and single-letter section in Program 2 if they do not match your actual information.
