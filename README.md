@@ -27,62 +27,45 @@ I predicted that dividing 250 by 4 using integer division would result in 62 bec
 
 ## Screenshots / Evidence
 
-> **How to add your screenshots:** Replace each INSERT SCREENSHOT HERE line with your screenshot. Save the image in this repository (for example, in a folder named `screenshots`) and use its relative path in Markdown, such as `![.NET version](screenshots/dotnet-version.png)`.
 
 ### Part A – Environment Setup
 
 **1. .NET SDK version (`dotnet --version`)**
 
-[INSERT SCREENSHOT HERE – dotnet --version]
+<img width="543" height="57" alt="image" src="https://github.com/user-attachments/assets/6fe38df0-123b-4f58-9007-001822bfdf7a" />
 
 **2. Visual Studio Code open with the Console App project**
 
-[INSERT SCREENSHOT HERE – project open in VS Code]
+<img width="779" height="354" alt="image" src="https://github.com/user-attachments/assets/0a7c3143-25d3-4664-b6a2-cf7e064baff0" />
 
 **3. First program running successfully**
 
-[INSERT SCREENSHOT HERE – Hello NTC output]
+<img width="866" height="126" alt="image" src="https://github.com/user-attachments/assets/c7241cfe-37b5-489a-bd42-41761970cd3f" />
 
 **4. Git version (`git --version`)**
 
-[INSERT SCREENSHOT HERE – git version]
+<img width="614" height="58" alt="image" src="https://github.com/user-attachments/assets/c9381251-05bd-4f56-b8fb-55f3624d4c5e" />
 
 **5. Git username and email configuration**
 
-[INSERT SCREENSHOT HERE – git config user.name and git config user.email]
+<img width="657" height="100" alt="image" src="https://github.com/user-attachments/assets/69e65e74-e80b-45b2-8428-9a4123020d5e" />
 
 **6. GitHub repository**
 
-[INSERT SCREENSHOT HERE – repository page showing the project files]
+<img width="1340" height="624" alt="image" src="https://github.com/user-attachments/assets/0938a72b-ef99-41be-ab26-8ce2170d1dcf" />
 
 ### Part B – Program Outputs
 
 **7. Program 1 – Hello NTC**
 
-[INSERT SCREENSHOT HERE – Program 1 output]
+<img width="857" height="99" alt="image" src="https://github.com/user-attachments/assets/e31d351b-1bed-4fd3-b89b-eaad135528da" />
 
 **8. Program 2 – Student Profile**
 
-[INSERT SCREENSHOT HERE – Program 2 output]
+<img width="765" height="131" alt="image" src="https://github.com/user-attachments/assets/ab2ffc97-6634-4fdb-9238-e1516028187a" />
 
 **9. Program 3 – Bill Splitter**
 
-[INSERT SCREENSHOT HERE – Program 3 output]
+<img width="781" height="130" alt="image" src="https://github.com/user-attachments/assets/92392398-c2da-456c-8725-e0fbd66ec537" />
 
-### Part C – Compile Error Practice
 
-**10. CS1002 – Semicolon Expected**
-
-[INSERT SCREENSHOT HERE – error shown after removing a semicolon]
-
-**11. CS0103 – Name Does Not Exist**
-
-[INSERT SCREENSHOT HERE – error shown after changing Console to console]
-
-**12. Git practice – `git pull`**
-
-[INSERT SCREENSHOT HERE – successful git pull command]
-
----
-
-**Reminder:** Update the sample age, GWA, and single-letter section in Program 2 if they do not match your actual information.
